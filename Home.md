@@ -9,7 +9,7 @@ Aplicación Spring Boot que permite ejecutar Quadient Inspire Designer desde una
 | Componente              | Versión recomendada    |
 |-------------------------|------------------------|
 | Java JDK               | 17          |
-| Maven                  | 3.9.9       |
+| Maven                  | 3.9.9 bin       |
 | Spring Boot            | 3.4.4                  |
 | Git                    | Última versión         |
 | IDE (recomendado)      | IntelliJ IDEA o VSCode |
