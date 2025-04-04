@@ -1,3 +1,4 @@
+
 # 🧾 TestQuadient – Generador PDF con InspireCLI
 
 Aplicación Spring Boot que permite ejecutar Quadient Inspire Designer desde una API REST para generar documentos PDF dinámicos a partir de archivos JSON. 
@@ -42,7 +43,19 @@ git clone https://github.com/tuusuario/testquadient.git
 cd testquadient
 ```
 
-2. **Compilar el proyecto**
+2. **Configurar variables de entorno para Maven (Windows)**
+- Ve a `Panel de Control > Sistema > Configuración avanzada del sistema > Variables de entorno`.
+- Crea una nueva variable de sistema:
+  - Nombre: `MAVEN_HOME`
+  - Valor: Ruta donde instalaste Maven (por ejemplo: `C:\Program Files\Apache\maven-3.8.8`)
+- Edita la variable `Path` y agrega:
+  - `%MAVEN_HOME%\bin`
+- Verifica:
+```bash
+mvn -v
+```
+
+3. **Compilar el proyecto**
 ```bash
 mvn clean install
 ```
